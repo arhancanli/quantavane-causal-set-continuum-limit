@@ -1,0 +1,51 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh stops with an error if the program fails (pipefail) or if no line
+# of its whole output begins with the RESULT text that is given to it.
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numpy
+        run: python3 -m pip install numpy==2.5.4
+      - name: Exact identities, rational arithmetic
+        run: |
+          ./run_and_check.sh "RESULT exact all identities hold" python3 exact.py
+      - name: Exact identities, control with one changed coefficient
+        run: |
+          ./run_and_check.sh "RESULT exact control: identities fail, as they must" python3 exact.py wrong
+      - name: Joint term with coth(theta) in flat space
+        run: |
+          ./run_and_check.sh "RESULT joint: all three errors shrink by more than 4 for each factor 100 in rho" python3 joint.py
+      - name: Joint term, control without coth(theta)
+        run: |
+          ./run_and_check.sh "RESULT joint control: the area without coth(theta) is not the limit, as it must be" python3 joint.py control
+      - name: Light cones that cross, static universe
+        run: |
+          ./run_and_check.sh "RESULT crossing four layers: all three errors shrink by more than 2 for each factor 10 in rho" python3 crossing.py
+      - name: Light cones that cross, five layers
+        run: |
+          ./run_and_check.sh "RESULT crossing five layers: all three errors shrink by more than 2 for each factor 10 in rho" python3 crossing.py five
+      - name: Light cones that cross, control with P(1) not zero
+        run: |
+          ./run_and_check.sh "RESULT crossing control: far part grows like rho^(1/2), as it must" python3 crossing.py control
+      - name: Expanding universe, curved joint, formula of Theorem 3
+        run: |
+          ./run_and_check.sh "RESULT expanding: leading coefficient confirmed, all four errors shrink by more than 2 for each factor 10 in rho" python3 expanding.py
+      - name: Expanding universe, control with P(1) not zero
+        run: |
+          ./run_and_check.sh "RESULT expanding control: far part grows like rho^(1/2), as it must" python3 expanding.py control
