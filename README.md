@@ -1,6 +1,6 @@
 # The continuum limit of the four-dimensional causal set action in regions without null conjugate points
 
-**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project. The proofs are not formalized in a proof assistant.
+**Arhan Canli** (Quantavane). Preprint, version 1.4, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project. The proofs are not formalized in a proof assistant.
 
 In causal set theory spacetime is a discrete partial order. Benincasa and Dowker (2010) gave a discrete d'Alembertian and an action for four dimensions. This paper is about their mean over random sprinklings of density ρ into a globally hyperbolic spacetime, for ρ → ∞. It is the counterpart of [Light-cone cusps and the continuum limit of the causal set d'Alembertian in four dimensions](https://github.com/arhancanli/quantavane-causal-set-caustics), which shows that the limits can fail at cusps of a light cone. For the action this was found before us, for another spacetime, in the public repository [q5m-ai/causal-sets](https://github.com/q5m-ai/causal-sets) (13 October 2026).
 
@@ -19,9 +19,9 @@ In causal set theory spacetime is a discrete partial order. Benincasa and Dowker
 The four coefficients 1, -9, 16, -8 cancel every contribution of the light cone whose shell volume has the powers v^(1/2), v and v^(3/2). Where k sheets cross without focusing, the volume of the interval is a sum of k squares, and three different null directions in four dimensions are always linearly independent. This gives exactly these powers, however many sheets there are. A cusp adds the power v^(9/7), which is not cancelled.
 
 ## What it does not say
-- Only d = 4, only means over sprinklings. Nothing about fluctuations or single causal sets, no rate of convergence.
+- Only d = 4, only means over sprinklings. Nothing about fluctuations or single causal sets, no rate of convergence. (For the action of regions without null conjugate pairs and in strict general position a rate, O(ρ^(-1/4)), is in the later paper [causal-set-action-at-cusps](https://github.com/arhancanli/quantavane-causal-set-action-at-cusps), Theorem 3.)
 - The boundary is one point or one smooth hypersurface on each side. Not covered: causal intervals whose ends are cut off, kinks and corners inside a boundary, timelike boundaries. The examples from which Conjecture 1' was inferred (lozenge, triangle, cone) have kinks and are not covered.
-- If P or Q is a point, its light cone may have crossings inside the region but not at the joint. That case is open.
+- If P or Q is a point, its light cone may have crossings inside the region but not at the joint. That case is treated in the later paper [causal-set-action-at-cusps](https://github.com/arhancanli/quantavane-causal-set-action-at-cusps) (Theorem 3), if the differentials of the functions that describe the sheets at the joint are linearly independent. The same paper has the behaviour of the mean action at cusps, for regions in general position.
 - (H) is sufficient. We do not claim that it is necessary.
 
 ## Earlier work
@@ -39,6 +39,7 @@ The four coefficients 1, -9, 16, -8 cancel every contribution of the light cone 
 Beyond the classes of metrics named here we know of no earlier proof in d = 4 (search of 24 December 2026). Section 11 of the paper lists the places that were searched and those that were not reached. If you know other earlier work, please open an issue and it will be credited.
 
 ## Versions
+- **1.4** (24 December 2026): pointers to [causal-set-action-at-cusps](https://github.com/arhancanli/quantavane-causal-set-action-at-cusps) for joints with corners, for a rate and for the action at cusps. The theorems, the proofs and the programs are unchanged.
 - **1.3** (24 December 2026): credit added for earlier work on joints with corners (q5m-ai, 16 and 17 October 2026; Z. He, 10 December 2026). The theorems, the proofs and the programs are unchanged.
 - **1.2** (24 December 2026): Remarks 1 and 3 of the paper now say what has been proved since in [causal-set-stability-at-cusps](https://github.com/arhancanli/quantavane-causal-set-stability-at-cusps) about the operators at cusps. The theorems, the proofs and the programs are unchanged.
 - **1.1** (24 December 2026): the thesis of C.-D. Pfeiffer is credited. The theorems, the proofs and the programs are unchanged.
