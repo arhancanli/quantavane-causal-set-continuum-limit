@@ -39,6 +39,7 @@ The four coefficients 1, -9, 16, -8 cancel every contribution of the light cone 
 Beyond the classes of metrics named here we know of no earlier proof in d = 4 (search of 24 December 2026). Section 11 of the paper lists the places that were searched and those that were not reached. If you know other earlier work, please open an issue and it will be credited.
 
 ## Versions
+- **1.3** (24 December 2026): credit added for earlier work on joints with corners (q5m-ai, 16 and 17 October 2026; Z. He, 10 December 2026). The theorems, the proofs and the programs are unchanged.
 - **1.2** (24 December 2026): Remarks 1 and 3 of the paper now say what has been proved since in [causal-set-stability-at-cusps](https://github.com/arhancanli/quantavane-causal-set-stability-at-cusps) about the operators at cusps. The theorems, the proofs and the programs are unchanged.
 - **1.1** (24 December 2026): the thesis of C.-D. Pfeiffer is credited. The theorems, the proofs and the programs are unchanged.
 - **1.0** (24 December 2026): first version.
