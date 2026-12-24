@@ -1,6 +1,6 @@
 # The continuum limit of the four-dimensional causal set action in regions without null conjugate points
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project. The proofs are not formalized in a proof assistant.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project. The proofs are not formalized in a proof assistant.
 
 In causal set theory spacetime is a discrete partial order. Benincasa and Dowker (2010) gave a discrete d'Alembertian and an action for four dimensions. This paper is about their mean over random sprinklings of density ρ into a globally hyperbolic spacetime, for ρ → ∞. It is the counterpart of [Light-cone cusps and the continuum limit of the causal set d'Alembertian in four dimensions](https://github.com/arhancanli/quantavane-causal-set-caustics), which shows that the limits can fail at cusps of a light cone. For the action this was found before us, for another spacetime, in the public repository [q5m-ai/causal-sets](https://github.com/q5m-ai/causal-sets) (13 October 2026).
 
@@ -37,6 +37,7 @@ The four coefficients 1, -9, 16, -8 cancel every contribution of the light cone 
 Beyond the classes of metrics named here we know of no earlier proof in d = 4 (search of 24 December 2026). Section 11 of the paper lists the places that were searched and those that were not reached. If you know other earlier work, please open an issue and it will be credited.
 
 ## Versions
+- **1.2** (24 December 2026): Remarks 1 and 3 of the paper now say what has been proved since in [causal-set-stability-at-cusps](https://github.com/arhancanli/quantavane-causal-set-stability-at-cusps) about the operators at cusps. The theorems, the proofs and the programs are unchanged.
 - **1.1** (24 December 2026): the thesis of C.-D. Pfeiffer is credited. The theorems, the proofs and the programs are unchanged.
 - **1.0** (24 December 2026): first version.
 
